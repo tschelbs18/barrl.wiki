@@ -1,5 +1,7 @@
 ## Project Approach
 
+To successfully build Barrl, we have broken up work into these main steps: <br/>
+
 **Wine Barrel Assembly**
 
 This step involves building the physical Barrl unit that users interact with. We used a second-hand wine barrel to store the liquids and created a door on the backside of the barrel, allowing for owners to easily replace or add liquids. A shelf was also constructed to keep the liquids upright. Atop the barrel is a customized wooden box that houses the drink platform, liquid tubes, and electrical hardware. These components will be partitioned into different sections to prevent the accidental leakage of liquid onto the electronics. 
