@@ -20,6 +20,7 @@ For the primary software and user experience, we plan to host a Flask (a lightwe
 
 HTML pages and CSS/JavaScript will be utilized for an aesthetic front end so that non-technical users can navigate easily and effectively via a mobile phone or laptop. As users interact with the front-end application, via authentication and proper commands, the API will interact with the Pi for pouring drinks to create an all-in-one experience via the mobile app and the physical device. 
 
+<br/>
 
 ***
 
@@ -52,7 +53,6 @@ HTML pages and CSS/JavaScript will be utilized for an aesthetic front end so tha
 * Food Grade Tubing
 * Kitchen Funnel
 * Wine Barrel
-
 
 **Software** <br/>
 For our software, we used Flask to act as our front-end web server.
