@@ -3,9 +3,9 @@ Welcome to the Barrl wiki! Barrl is complete end-to-end bartending system design
 <br/>
 
 **Team:** <br/>
-Ted Schelble (@tschelbs18) <br/>
+Erik Delanois (@JEDelanois) <br/>
 Gabrielle Evaristo (@gabbyevaristo) <br/>
-Erik Delanois (@JEDelanois) 
+Ted Schelble (@tschelbs18)
 
 ***
 
