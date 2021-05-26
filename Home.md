@@ -19,4 +19,5 @@ Welcome to the Barrl wiki! Barrl is complete end-to-end bartending system design
 &nbsp;&nbsp;&nbsp; 2. Development Roles <br/>
 &nbsp;&nbsp;&nbsp; 3. Hardware and Software Tools <br/>
 3. Milestones and Deliverables
-4. Documentation
+4. Current Progress
+5. Documentation
