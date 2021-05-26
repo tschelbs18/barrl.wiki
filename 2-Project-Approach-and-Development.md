@@ -1,3 +1,5 @@
+## Project Approach
+
 ### Wine Barrel Assembly
 
 This step involves building the physical Barrl unit that users interact with. We will use a second-hand wine barrel to store the liquids. For owner ease, we plan to cut through the backside of the barrel, thereby creating a door that allows owners to easily replace or add liquids. Atop the barrel will be a customized wooden box that houses the drink platform, liquid tubes, and electrical hardware. These components will be partitioned into different sections to prevent the accidental leakage of liquid onto the electronics. We will also construct a stand that will be propped inside of the barrel to keep the liquids upright and in place.
