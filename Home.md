@@ -1,4 +1,4 @@
-Welcome to the Barrl wiki! Barrl is an Automatic Bartending Robot designed for buying drinks contactlessly, safely, and cheaply.
+Welcome to the Barrl wiki! Barrl is complete end-to-end bartending system designed for legal customers to purchase drinks quickly, efficiently, and contactlessly.
 
 **Team:** <br />
 Ted Schelble (@tschelbs18) <br />
