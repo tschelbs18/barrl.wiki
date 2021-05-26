@@ -51,7 +51,7 @@ HTML pages and CSS/JavaScript will be utilized for an aesthetic front end so tha
 * Kitchen Funnel
 * Wine Barrel
 
-</br>
+<br/>
 
-**Software**
+**Software** <br/>
 For our software, we used Flask to act as our front-end web server.
