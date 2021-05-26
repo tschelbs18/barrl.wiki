@@ -1,3 +1,8 @@
+Our project is divided into five main deliverables, two of which are completed by the team as a whole. These deliverables include wine barrel assembly, configuration of electrical components, implementation of embedded software, owners portal front end, and customers portal front end.
+
+***
+
+
 | Milestones     | Responsible Person  |
 | :------------- | :-----------------: | 
 |  Assemble barrel. Add a door and shelf. Build wooden box to house dispensing unit and electronics. | All |
