@@ -10,7 +10,7 @@ Erik Delanois (@JEDelanois)
 Pages:
 
 1. Project Overview
-2. Project Approach <\br>
+2. Project Approach <br/>
 &nbsp;&nbsp;&nbsp; 1. High Level Objectives <br/>
 &nbsp;&nbsp;&nbsp; 2. Development Roles <br/>
 &nbsp;&nbsp;&nbsp; 3. Hardware and Software Tools <br/>
