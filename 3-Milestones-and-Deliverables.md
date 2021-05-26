@@ -5,7 +5,7 @@ Our project is divided into five main deliverables, two of which are completed b
 
 | Deliverables     | Responsible Person  |
 | :------------- | :-----------------: | 
-|  Wine Barrel Assembly <br\> Add a door and shelf. Build wooden box to house dispensing unit and electronics. | All |
+|  Wine Barrel Assembly <br/> Add a door and shelf. Build wooden box to house dispensing unit and electronics. | All |
 |  Wire electrical components (Raspberry Pi, motors, power supply, etc.). Integrate electronics board with barrel. Install tubes. | All |
 |  Implement embedded software code. Write code that interacts with the pumps and code that allows modification of liquids, drinks, and prices. | Erik | 
 |  Build front end of owners portal. Create owner authentication. | Ted |
