@@ -1,9 +1,9 @@
 Welcome to the Barrl wiki! Barrl is an Automatic Bartending Robot.
 
-Team:
-Ted Schelble (@tschelbs18)
-Gabrielle Evaristo (@gabbyevaristo)
-Erik Delanois (@JEDelanois)
+Team: <br />
+Ted Schelble (@tschelbs18) <br />
+Gabrielle Evaristo (@gabbyevaristo) <br />
+Erik Delanois (@JEDelanois) 
 
 ***
 
