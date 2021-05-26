@@ -53,4 +53,5 @@ HTML pages and CSS/JavaScript will be utilized for an aesthetic front end so tha
 
 </br>
 
+**Software**
 For our software, we used Flask to act as our front-end web server.
