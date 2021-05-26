@@ -10,3 +10,9 @@ Erik Delanois (@JEDelanois)
 Pages:
 
 1. Project Overview
+2. Project Approach
+> 1. High Level Objectives
+> 2. Development Roles
+> 3. Hardware and Software Tools
+3. Milestones and Deliverables
+4. Documentation
