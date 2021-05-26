@@ -1,5 +1,7 @@
 Our project is divided into five main deliverables, two of which are completed by the team as a whole. These deliverables include assembling the wine barrel, configuring the electrical components, implementing the embedded software, and building out the front end of the owners and customer portals.
 
+> Note: Each deliverable consists of several smaller milestones to make the workload more manageable.
+
 <br/> 
 
 
