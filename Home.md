@@ -10,8 +10,9 @@ Erik Delanois (@JEDelanois)
 Pages:
 
 1. Project Overview
-2. Project Approach <br/>
-&nbsp;&nbsp;&nbsp; 1. Development Roles <br/>
-&nbsp;&nbsp;&nbsp; 2. Hardware and Software Tools <br/>
+2. Project Approach and Development <br/>
+&nbsp;&nbsp;&nbsp; 1. Project Approach <br/>
+&nbsp;&nbsp;&nbsp; 2. Development Roles <br/>
+&nbsp;&nbsp;&nbsp; 3. Hardware and Software Tools <br/>
 3. Milestones and Deliverables
 4. Documentation
