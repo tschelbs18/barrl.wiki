@@ -31,7 +31,9 @@ HTML pages and CSS/JavaScript will be utilized for an aesthetic front end so tha
 |  Electronics Engineer for the configuration of electrical components | All |
 |  Embedded Software Developer for the Raspberry Pi | Erik |
 |  Full-stack Web Developer for Flask | Gabrielle and Ted |
-|  Quality Assurance (QA) Tester for unit and end-to-end tests  | All |
+|  Quality Assurance (QA) Tester for unit and end-to-end tests  | All | 
+
+<br/>
 
 
 ***
@@ -51,7 +53,6 @@ HTML pages and CSS/JavaScript will be utilized for an aesthetic front end so tha
 * Kitchen Funnel
 * Wine Barrel
 
-<br/>
 
 **Software** <br/>
 For our software, we used Flask to act as our front-end web server.
