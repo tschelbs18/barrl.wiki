@@ -19,7 +19,7 @@
 
 ## Hardware and Software Tools
 
-Hardware Tools
+**Hardware Tools**
 * Raspberry Pi 4 
 * 8 Channel Relay 
 * 12V Switching Power Supply
