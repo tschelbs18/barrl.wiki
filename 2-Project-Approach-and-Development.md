@@ -14,7 +14,7 @@ With respect to our Raspberry Pi, we programmed the microcontroller using Python
 
 **Front-End Software**
 
-For the primary software and user experience, we hosted a Flask application on our Raspberry Pi. Our Flask application has two primary user types: managers and customers. Managers require a password to access functionality like adding new drinks, confirming bottle changes, updating the menu, and changing prices. Customers, on the other hand, can access the server by scanning a QR code on the Barrl device that will reroute them to Barrl’s online menu. From there, users can select a specific drink, view their subtotal, pay, and have their drink poured. These workflows are handled via specific routes and pages within our web application. We also integrated Stripe API so that users are billed before the drink is even poured. 
+For the primary software and user experience, we hosted a Flask application on our Raspberry Pi. Our Flask application has two primary user types: managers and customers. Managers require a password to access functionality like adding new drinks, confirming bottle changes, updating the menu, and changing prices. Customers, on the other hand, can access the server by scanning a QR code on the Barrl device that will reroute them to Barrl’s online menu. From there, users can select a specific drink, view their subtotal, pay, and have their drink poured. These workflows are handled via specific routes and pages within our web application. We also integrated the Stripe API so that users are billed before the drink is even poured. 
 
 <br/>
 
