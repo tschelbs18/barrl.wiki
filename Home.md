@@ -3,9 +3,11 @@ Welcome to the Barrl wiki! Barrl is complete end-to-end bartending system design
 <br/>
 
 **Team:** <br/>
-Erik Delanois (@JEDelanois) <br/>
-Gabrielle Evaristo (@gabbyevaristo) <br/>
-Ted Schelble (@tschelbs18)
+| Team Member        | Email                 | GitHub              |
+| :----------------- | :-------------------- | :-----------------: | 
+| Erik Delanois      | jedelanois@gmail.com  | @JEDelanois         |
+| Gabrielle Evaristo | gevarist@ucsd.edu     | @gabbyevaristo      |
+| Ted Schelble       | eschelbl@ucsd.edu     | @tschelbs18         |
 
 ***
 
