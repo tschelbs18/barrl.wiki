@@ -1,4 +1,6 @@
-## High Level Objectives
+We propose Barrl, a complete end-to-end bartending system that allows legal customers to purchase drinks quickly, efficiently, and contactlessly. The target market likely to be interested in this product includes bars and restaurants, mainly those that desire to increase drink sales by streamlining the beverage purchasing process while simultaneously increasing customer capacity as the need for human bartenders to occupy customer dining areas is reduced.
+
+
 
 
 ***
