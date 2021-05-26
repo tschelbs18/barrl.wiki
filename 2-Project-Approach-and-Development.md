@@ -2,12 +2,11 @@
 
 **Wine Barrel Assembly**
 
-This step involves building the physical Barrl unit that users interact with. We will use a second-hand wine barrel to store the liquids. For owner ease, we plan to cut through the backside of the barrel, thereby creating a door that allows owners to easily replace or add liquids. Atop the barrel will be a customized wooden box that houses the drink platform, liquid tubes, and electrical hardware. These components will be partitioned into different sections to prevent the accidental leakage of liquid onto the electronics. We will also construct a stand that will be propped inside of the barrel to keep the liquids upright and in place.
-
+This step involves building the physical Barrl unit that users interact with. We used a second-hand wine barrel to store the liquids and created a door on the backside of the barrel, allowing for owners to easily replace or add liquids. A shelf was also constructed to keep the liquids upright. Atop the barrel is a customized wooden box that houses the drink platform, liquid tubes, and electrical hardware. These components will be partitioned into different sections to prevent the accidental leakage of liquid onto the electronics. 
 
 **Configuration and Fabrication of Hardware**
 
-This stage of the project will involve putting together all of the electrical hardware components that we are using to build Barrl. The main electronics we will be using are a Raspberry Pi 4, six Peristaltic Pumps, an 8 Channel Relay and a 12V Switching Power Supply. The Raspberry Pi 4 will act as the microcontroller to handle the code and logic for physical operations. The Pi will also be running a local Flask App instance. As the central repository for our code, the Pi will use Python code to control its input/output peripherals. These peripherals will be connected to an $8$ Channel Relay, which will trigger the motors for the liquid pumps. The pumps will be attached to Food-Grade Tubing - the tubes will flow from the bottles housed within our wine barrel, to the pumps, and then through the funnel dispenser on the top of the Barrl unit where the drink is poured. A $12$V power supply will also be used to power the motors of the pumps.
+The main electronics are a Raspberry Pi 4, six Peristaltic Pumps, an 8 Channel Relay, and a 12V Switching Power Supply. (The rest of the electronics can be found [here](#hardware-and-software-tools)). The Raspberry Pi 4 acts as the microcontroller to handle the code and logic for physical operations, and is also running our local Flask App. The Pi's input/output peripherals are connected to an 8 Channel Relay, which will trigger the motors for the liquid pumps. The 12V power supply is used to power the motors of the pumps.
 
 **Embedded Software**
 
@@ -15,7 +14,7 @@ With respect to our Raspberry Pi, we programmed the microcontroller using Python
 
 **Front-End Software**
 
-For the primary software and user experience, we hosted Flask (a lightweight web development framework that functions like a REST API) application on our Raspberry Pi. Our Flask application has two primary user types: managers and customers. Managers require a password to access functionality like adding new drinks, confirming bottle changes, updating the menu, and changing prices. Customers, on the other hand, can access the server by scanning a QR code on the Barrl device that will reroute them effectively to Barrl’s online menu. From there, users can select a specific drink, view their subtotal, pay, and have their drink poured. These workflows are handled via specific routes and pages within our web application. We also integrated Stripe API into our application so that users are billed before the drink is even poured. 
+For the primary software and user experience, we hosted a Flask application on our Raspberry Pi. Our Flask application has two primary user types: managers and customers. Managers require a password to access functionality like adding new drinks, confirming bottle changes, updating the menu, and changing prices. Customers, on the other hand, can access the server by scanning a QR code on the Barrl device that will reroute them effectively to Barrl’s online menu. From there, users can select a specific drink, view their subtotal, pay, and have their drink poured. These workflows are handled via specific routes and pages within our web application. We also integrated Stripe API into our application so that users are billed before the drink is even poured. 
 
 <br/>
 
