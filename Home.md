@@ -1,13 +1,15 @@
 Welcome to the Barrl wiki! Barrl is complete end-to-end bartending system designed for legal customers to purchase drinks quickly, efficiently, and contactlessly.
 
-**Team:** <br />
-Ted Schelble (@tschelbs18) <br />
-Gabrielle Evaristo (@gabbyevaristo) <br />
+<br/>
+
+**Team:** <br/>
+Ted Schelble (@tschelbs18) <br/>
+Gabrielle Evaristo (@gabbyevaristo) <br/>
 Erik Delanois (@JEDelanois) 
 
 ***
 
-Pages:
+**Pages:**
 
 1. Project Overview
 2. Project Approach and Development <br/>
