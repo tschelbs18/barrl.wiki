@@ -13,9 +13,8 @@ Ted Schelble (@tschelbs18)
 
 1. Project Abstract
 2. Project Approach and Development <br/>
-&nbsp;&nbsp;&nbsp; 1. Project Overview <br/>
-&nbsp;&nbsp;&nbsp; 2. Project Approach <br/>
-&nbsp;&nbsp;&nbsp; 3. Development Roles <br/>
-&nbsp;&nbsp;&nbsp; 4. Hardware and Software Tools <br/>
+&nbsp;&nbsp;&nbsp; 1. Project Approach <br/>
+&nbsp;&nbsp;&nbsp; 2. Development Roles <br/>
+&nbsp;&nbsp;&nbsp; 3. Hardware and Software Tools <br/>
 3. Milestones and Deliverables
 4. Documentation
