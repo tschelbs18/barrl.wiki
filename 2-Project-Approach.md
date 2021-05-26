@@ -14,12 +14,6 @@
 |  Quality Assurance (QA) Tester for unit and end-to-end tests  | All |
 
 
-* Wine barrel assembler - All
-* Electronics Engineer for the configuration of electrical components - All
-* Embedded Software Developer for the Raspberry Pi - Erik
-* Full-stack Web Developer for Flask - Gabrielle and Ted
-* Quality Assurance (QA) Tester for unit and end-to-end tests - All
-
 ***
 
 
