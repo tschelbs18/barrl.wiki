@@ -6,4 +6,4 @@
 |  Implement embedded software code. Write code that interacts with the pumps and code that allows modification of liquids, drinks, and prices. | Erik | 
 |  Build front end of owners portal. Create owner authentication. | Ted |
 |  Build front end of customer portal. Integrate Stripe API for payment.  | Gabrielle | 
-|  Perform end-to-end testing and documentation.  | All \| 
+|  Perform end-to-end testing and documentation.  | All | 
