@@ -1,8 +1,10 @@
-The main files and folders within our repo are:
+The main files and folders within our repository are:
 
-* ``` app.py ``` which declares all of the application's roots. 
-* ``` templates ``` folder which stores our HTML files.
-* ``` static ``` folder which stores our CSS and JavaScript files.
+* ``` app.py ``` which declares all of the application's roots, manages GET and POST requests, and maintains information on user sessions.
+* ``` bottles.json ``` which stores the liquids connected to each pump. Other properties such as size of liquid, brand, and estimated fill are also stored.
+* ``` menu.json ``` which stores all drinks and their associated price, ingredients, and image.
+* ``` templates ``` folder which stores all of our HTML files.
+* ``` static ``` folder which stores all of our CSS and JavaScript files.
 * ``` pi ``` folder which stores all files related to the embedded software.
 
 <br/>
@@ -20,18 +22,16 @@ The embedded code is split into three main services, all located in the ``` pi/ 
 <br/>
 
 
-## Web App
-
-
-
-
 ## Customer Portal
+
+
 
 
 <br/>
 
+
 ## Owners Portal
 
-The owner's portal code can be found in admin specific routes contained in the ``` app.py ``` file, such as ``` /admin ```. Admin specific files pertaining to logging in, and managing the menu and bottles/ingredients within Barrl can be found in the static folder (e.g. admin.js) and templates folder (e.g. admin.html). 
+The owners portal code can be found in admin specific routes contained in the ``` app.py ``` file, such as ``` /admin ```. Admin specific files pertaining to logging in, and managing the menu and bottles/ingredients within Barrl can be found in the static folder (e.g. admin.js) and templates folder (e.g. admin.html). 
 
 Additionally, it is worth noting that the admin code utilizes the embedded code above heavily in order to perform its necessary functions.
