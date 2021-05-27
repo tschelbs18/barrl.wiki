@@ -24,14 +24,13 @@ The embedded code is split into three main services, all located in the ``` pi/ 
 
 ## Customer Portal
 
-
-
+Customer portal pages consists of the home page, the menu, the cart, and pour portal. The HTML and Javascript files for the customer portal are located within the ``` templates ``` and  ``` static ``` folders and are named ``` index ```, ``` menu ```, ``` cart ```, and ``` pour_portal ``` bar the extensions. Routes for these pages are declared in ``` app.py ```. These files deal with the design of the portal, as well as operations that occur when a user adds a drink to their cart, removes or edits an item from their cart, pays, and pours their drinks. 
 
 <br/>
 
 
 ## Owners Portal
 
-The owners portal code can be found in admin specific routes contained in the ``` app.py ``` file, such as ``` /admin ```. Admin specific HTML and Javascript files pertaining to logging in, and managing the menu and bottles/ingredients within Barrl can be found in the ``` static ``` and ``` templates ``` folder.
+The owners portal code can be found in admin specific routes contained in the ``` app.py ``` file, such as ``` /admin ```. Admin specific HTML and Javascript files pertaining to logging in, and managing the menu and bottles/ingredients within Barrl can be found in the ``` templates ``` and  ``` static ``` folders and are prefixed with "admin."
 
 Additionally, it is worth noting that the admin code utilizes the embedded code above heavily in order to perform its necessary functions.
