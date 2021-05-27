@@ -22,7 +22,7 @@ For the primary software and user experience, we hosted a Flask application on o
 
 ***
 
-## Longer Term Goals 
+## Long Term Goals 
 
 * Increase number of dispensable liquids 
 * Expand type of beverages served
