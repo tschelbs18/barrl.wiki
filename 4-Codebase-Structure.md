@@ -32,6 +32,6 @@ The embedded code is split into three main services, all located in the ``` pi/ 
 
 ## Owners Portal
 
-The owners portal code can be found in admin specific routes contained in the ``` app.py ``` file, such as ``` /admin ```. Admin specific files pertaining to logging in, and managing the menu and bottles/ingredients within Barrl can be found in the static folder (e.g. admin.js) and templates folder (e.g. admin.html). 
+The owners portal code can be found in admin specific routes contained in the ``` app.py ``` file, such as ``` /admin ```. Admin specific HTML and Javascript files pertaining to logging in, and managing the menu and bottles/ingredients within Barrl can be found in the ``` static ``` and ``` templates ``` folder.
 
 Additionally, it is worth noting that the admin code utilizes the embedded code above heavily in order to perform its necessary functions.
