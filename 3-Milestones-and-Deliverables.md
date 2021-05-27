@@ -29,7 +29,7 @@ Our progress as of Wednesday, May 26, 2021:
 **Configuration of Electrical Components** The Pi has been initialized and all electrical components have been wired up. We have also successfully calibrated our motors. We have yet to install the tubing, but have already set a date to meet in person to complete it. <br/>
 > [Demonstration](https://drive.google.com/drive/u/0/folders/1C1rN2-LLaGhINAWu8Z799t7hzfnsjKvX)
 
-**Embedded Software** Currently the embedded software is just about complete. All code necessary for creating, modifying, and storing drink and ingredient data is complete along with the essential code that is responsible for interacting with the pump hardware in order to pour a beverage.  
+**Embedded Software** Currently, the embedded software is just about complete. All code necessary for creating, modifying, and storing drink and ingredient data is complete along with the essential code that is responsible for interacting with the pump hardware in order to pour a beverage.  
 
 **Owners Portal** We are currently working on building out the front end for this portal and the code necessary to interact with JSON files that represent the bottles inventory as well as the menu. Basic authentication for owners has been completed. <br/>
 > [Demonstration](https://drive.google.com/drive/folders/1GmV46DoUw3X_JUh_r-iv-obLCvuNGcu2?usp=sharing)
