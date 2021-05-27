@@ -22,6 +22,20 @@ For the primary software and user experience, we hosted a Flask application on o
 
 ***
 
+## Longer Term Goals 
+
+* Increase number of dispensable liquids 
+* Expand type of beverages served
+* Automated cup dispensing system
+* Ice dispenser
+* Refrigeration unit to keep liquids cold
+* Empty liquid bottle sensing
+* Safeguard system for spill protection
+
+<br/>
+
+***
+
 ## Development Roles
 
 | Roles    | Persons |
