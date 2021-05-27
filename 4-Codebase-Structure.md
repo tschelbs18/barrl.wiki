@@ -8,11 +8,15 @@ The embedded code is split into three main services, all located in the ``` pi/ 
 
 * PouringService - This service contains the functionality for pouring beverages. Once a drink is selected from the menu, this portion of the code will leverage the Menu and Ingredient services to ensure the requested drink is pourable with the current ingredients on tap and will then proceed to send proper instructions to the pumps in order to make the drink.
 
+<br/>
+
+## Customer Portal
 
 
-## Web App
+<br/>
 
 ## Owners Portal
+
 The owner's portal code can be found in admin specific routes contained in the app.py file, such as "/admin." Admin specific files pertaining to logging in, and managing the menu and bottles/ingredients within Barrl can be found in the static folder (e.g. admin.js) and templates folder (e.g. admin.html). 
 
 Additionally, it is worth noting that the admin code utilizes the embedded code above heavily in order to perform its necessary functions.
