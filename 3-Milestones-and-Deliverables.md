@@ -30,6 +30,7 @@ Our progress as of Wednesday, May 26, 2021:
 > [Demonstration](https://drive.google.com/drive/u/0/folders/1C1rN2-LLaGhINAWu8Z799t7hzfnsjKvX)
 
 **Embedded Software** Currently, the embedded software is just about complete. All code necessary for creating, modifying, and storing drink and ingredient data is complete along with the essential code that is responsible for interacting with the pump hardware in order to pour a beverage.  
+> [Demonstration](https://github.com/tschelbs18/barrl/tree/main/pi)
 
 **Owners Portal** We are currently working on building out the front end for this portal and the code necessary to interact with JSON files that represent the bottles inventory as well as the menu. Basic authentication for owners has been completed. <br/>
 > [Demonstration](https://drive.google.com/drive/folders/1GmV46DoUw3X_JUh_r-iv-obLCvuNGcu2?usp=sharing)
