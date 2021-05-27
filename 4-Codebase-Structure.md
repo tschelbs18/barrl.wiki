@@ -1,3 +1,12 @@
+The main files and folders within our repo are:
+
+* ``` app.py ``` which declares all of the application's roots. 
+* ``` templates ``` folder which stores our HTML files.
+* ``` static ``` folder which stores our CSS and JavaScript files.
+* ``` pi ``` folder which stores all files related to the embedded software.
+
+<br/>
+
 ## Embedded Code
 
 The embedded code is split into three main services, all located in the ``` pi/ ``` directory.
@@ -10,6 +19,12 @@ The embedded code is split into three main services, all located in the ``` pi/ 
 
 <br/>
 
+
+## Web App
+
+
+
+
 ## Customer Portal
 
 
@@ -17,6 +32,6 @@ The embedded code is split into three main services, all located in the ``` pi/ 
 
 ## Owners Portal
 
-The owner's portal code can be found in admin specific routes contained in the app.py file, such as "/admin." Admin specific files pertaining to logging in, and managing the menu and bottles/ingredients within Barrl can be found in the static folder (e.g. admin.js) and templates folder (e.g. admin.html). 
+The owner's portal code can be found in admin specific routes contained in the ``` app.py ``` file, such as ``` /admin ```. Admin specific files pertaining to logging in, and managing the menu and bottles/ingredients within Barrl can be found in the static folder (e.g. admin.js) and templates folder (e.g. admin.html). 
 
 Additionally, it is worth noting that the admin code utilizes the embedded code above heavily in order to perform its necessary functions.
