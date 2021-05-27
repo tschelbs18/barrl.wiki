@@ -4,7 +4,7 @@ To successfully build Barrl, we have broken up work into these main steps: <br/>
 
 **Wine Barrel Assembly**
 
-This step involves building the physical Barrl unit that users interact with. We used a second-hand wine barrel to store the liquids and created a door on the backside of the barrel, allowing for owners to easily replace or add liquids. A shelf was also constructed to keep the liquids upright. Atop the barrel is a customized wooden box that houses the drink platform, liquid tubes, and electrical hardware. These components will be partitioned into different sections to prevent the accidental leakage of liquid onto the electronics. 
+This step involves building the physical Barrl unit that users interact with. We used a second-hand wine barrel to store the liquids and created a door on the backside of the barrel, allowing for owners to easily replace or add liquids. A shelf was also constructed to keep the liquids upright. Atop the barrel is a customized wooden box that houses the drink platform, liquid tubes, and electrical hardware. These components are partitioned into different sections to prevent the accidental leakage of liquid onto the electronics. 
 
 **Configuration and Fabrication of Hardware**
 
@@ -12,7 +12,7 @@ The main electronics are a Raspberry Pi 4, six Peristaltic Pumps, an 8 Channel R
 
 **Embedded Software**
 
-With respect to our Raspberry Pi, we programmed the microcontroller using Python to control and manage the specific motor pumps corresponding to certain bottles. For development purposes, we standardized a set of 6 liquids that are used for pouring drinks. In addition, we evaluated and regulated the amount of liquid that is poured upon each trigger of the electronic pumps. We also ensured that Barrl can connect to a WiFi network for usage. All of this code and functionality will be housed as a REST API structure so that our front-end Flask app can interact with it.
+With respect to our Raspberry Pi, we programmed the microcontroller using Python to control and manage the specific motor pumps corresponding to certain bottles. For development purposes, we standardized a set of 6 liquids that are used for pouring drinks. In addition, we evaluated and regulated the amount of liquid that is poured upon each trigger of the electronic pumps. We also ensured that Barrl can connect to a WiFi network for usage. All of this code and functionality is housed as a REST API structure so that our front-end Flask app can interact with it.
 
 **Front-End Software**
 
