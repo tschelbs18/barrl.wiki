@@ -1,4 +1,4 @@
-Welcome to the Barrl wiki! Barrl is complete end-to-end bartending system designed for legal customers to purchase drinks quickly, efficiently, and contactlessly.
+Welcome to the Barrl wiki! Barrl is complete end-to-end bartending system designed for legal customers to purchase and pour drinks quickly, efficiently, and contactlessly.
 
 <br/>
 
