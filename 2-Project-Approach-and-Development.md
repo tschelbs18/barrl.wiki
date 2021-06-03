@@ -84,4 +84,6 @@ For our software, we used Flask to act as our front-end web server. Our codebase
 
 ![app diagram](https://github.com/tschelbs18/barrl/appDiagramVersion2.png)
 
+[[https://github.com/tschelbs18/barrl/blob/main/appDiagramVersion2.png|alt=appDiagram]]
+
 
