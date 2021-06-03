@@ -20,13 +20,17 @@ For the primary software and user experience, we hosted a Flask application on o
 
 <br/>
 
+***
 
-** Place system diagram here **
+
+## System Diagram
+
 
 
 <br/>
 
 ***
+
 
 ## Long Term Goals 
 
