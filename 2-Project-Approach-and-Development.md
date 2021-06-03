@@ -80,6 +80,8 @@ For the primary software and user experience, we hosted a Flask application on o
 For our software, we used Flask to act as our front-end web server. Our codebase consists of Python, JavaScript, CSS, and HTML.
 
 
-[[https://github.com/tschelbs18/barrl/appDiagramVersion2.png]]
+[[![app diagram](https://github.com/tschelbs18/barrl/appDiagramVersion2.png)]]
+
+![app diagram](https://github.com/tschelbs18/barrl/appDiagramVersion2.png)
 
 
