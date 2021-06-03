@@ -1,8 +1,9 @@
 The main files and folders within our repository are:
 
 * ``` app.py ``` which declares all of the application's roots, manages GET and POST requests, and maintains information on user sessions.
-* ``` bottles.json ``` which stores the liquids connected to each pump. Other properties such as size of liquid, brand, and estimated fill are also stored.
+* ``` ingredients.json ``` which stores all the liquid/ingredients in the database. Other properties such as type of liquid, brand, and estimated fill are also stored.
 * ``` menu.json ``` which stores all drinks and their associated price, ingredients, and image.
+* ``` pumpMap.json ``` which stores a mapping between the six pumps and what ingredient is currently connected to it.
 * ``` templates ``` folder which stores all of our HTML files.
 * ``` static ``` folder which stores all of our CSS and JavaScript files.
 * ``` pi ``` folder which stores all files related to the embedded software.
