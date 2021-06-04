@@ -27,7 +27,6 @@ For the primary software and user experience, we hosted a Flask application on o
 
 [[https://github.com/tschelbs18/barrl/blob/main/appDiagramVersion2.png|alt=appDiagram]]
 
-<br/>
 
 ***
 
