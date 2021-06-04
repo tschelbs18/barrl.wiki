@@ -1,7 +1,5 @@
 ## Project Approach
 
-[[https://github.com/tschelbs18/barrl/blob/main/appDiagramVersion2.png|alt=appDiagram]]
-
 To successfully build Barrl, we have broken up work into these main steps: <br/>
 
 **Wine Barrel Assembly**
@@ -27,7 +25,7 @@ For the primary software and user experience, we hosted a Flask application on o
 
 ## System Diagram
 
-
+[[https://github.com/tschelbs18/barrl/blob/main/appDiagramVersion2.png|alt=appDiagram]]
 
 <br/>
 
