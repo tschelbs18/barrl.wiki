@@ -2,4 +2,6 @@ Today, the process of getting an alcoholic drink at a bar or social event is a n
 
 
 
-<img src="https://github.com/tschelbs18/barrl/blob/main/wiki_images/barrl_unit.jpeg" width="70" height="70">
+<p align="center">
+<img src="https://github.com/tschelbs18/barrl/blob/main/wiki_images/barrl_unit.jpeg" width="300" height="400">
+</p>
